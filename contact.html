@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Nusk Company</title>
+    <link rel="stylesheet" href="Sheet.css">
+</head>
+<body>
+    <ul class="active">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+    <hr>
+
+    <main>
+        <h1 class="contact-heading">
+            <span class="line" id="contactLine1">You can contact us through</span>
+            <span class="line" id="contactLine2">WhatsApp | Instagram | Twitter</span>
+        </h1>
+
+        <div class="footer">
+            <table>
+                <tr>
+                    <th rowspan="5"><span class="ncaa-badge">NCAA</span></th>
+                    <th></th>
+                    <th style="width:10%"></th>
+                    <th style="width:20%">Nusk</th>
+                    <th style="width:20%">Admissions</th>
+                    <th style="width:20%">Location</th>
+                    <th>Contact</th>
+                </tr>
+                <tr>
+                    <td height="30" colspan="1"></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th></th>
+                    <th></th>
+                    <td>About Us</td>
+                    <td>Find Programs</td>
+                    <td>Map</td>
+                    <td>+966 533272215<br>+966 552989577</td>
+                </tr>
+                <tr>
+                    <th></th>
+                    <th></th>
+                    <td>Quality &amp; Accreditation</td>
+                    <td></td>
+                    <td>Campus Life</td>
+                    <td>202311132@yu.edu.sa<br>202311873@yu.edu.sa</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Contact Us</td>
+                </tr>
+            </table>
+
+            <span class="nusk-logo-text">NUSK</span>
+
+            <table class="social">
+                <tr>
+                    <td><span class="social-icon whatsapp" aria-label="WhatsApp">WhatsApp</span></td>
+                    <td><img src="images/twi.jpg" alt="Twitter"></td>
+                    <td><img src="images/inst.svg" alt="Instagram"></td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="footer_nav">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Nusk Company 2026 ©</a>
+        </div>
+    </main>
+
+    <div class="uni-bar">
+        <span class="name">Al Yamamah University</span>
+        <span>جامعة اليمامة</span>
+        <span class="tagline">A Better Tomorrow</span>
+    </div>
+
+    <script>
+        (function () {
+            var line1 = document.getElementById("contactLine1");
+            var line2 = document.getElementById("contactLine2");
+            if (!line1 || !line2) return;
+            var part1 = line1.textContent;
+            var part2 = line2.textContent;
+            line1.textContent = "";
+            line2.textContent = "";
+            var speed = 70;
+
+            function typeInto(el, text, done) {
+                var i = 0;
+                (function step() {
+                    if (i < text.length) {
+                        el.textContent += text.charAt(i++);
+                        setTimeout(step, speed);
+                    } else if (done) {
+                        done();
+                    }
+                })();
+            }
+
+            window.addEventListener("load", function () {
+                typeInto(line1, part1, function () {
+                    typeInto(line2, part2);
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

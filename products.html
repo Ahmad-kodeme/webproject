@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products — Nusk Company</title>
+    <link rel="stylesheet" href="Sheet.css">
+</head>
+<body>
+    <ul class="active">
+        <li><a href="home.html">Home</a></li>
+        <li>
+            <a class="active" href="products.html">Products</a>
+            <select id="products" name="products" onchange="if (this.value) window.location.href = this.value;">
+                <option value="">Choose</option>
+                <option value="Electronics.html">Electronics</option>
+                <option value="batteri.html">Battery</option>
+            </select>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+    <hr>
+
+    <main>
+        <h1 class="products-title">Please choose an option from the top list</h1>
+    </main>
+
+    <div class="uni-bar">
+        <span class="name">Al Yamamah University</span>
+        <span>جامعة اليمامة</span>
+        <span class="tagline">A Better Tomorrow</span>
+    </div>
+</body>
+</html>

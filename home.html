@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home — Nusk Company</title>
+    <link rel="stylesheet" href="Sheet.css">
+</head>
+<body>
+    <ul class="active">
+        <li><a class="active" href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+    <hr>
+
+    <main>
+        <h3 class="welcome">Welcome to Nusk Company</h3>
+
+        <p class="creat">If you want to create an account fill out:</p>
+
+        <form class="signup-form" action="products.html" method="post" onsubmit="return validateSignup();">
+            <label for="firstName">First name</label>
+            <input id="firstName" type="text" name="first_name" required>
+
+            <label for="lastName">Last name</label>
+            <input id="lastName" type="text" name="last_name" required>
+
+            <label for="email">Your email</label>
+            <input id="email" type="email" name="email" required>
+
+            <label for="phone">Your phone number</label>
+            <input id="phone" type="tel" name="phone">
+
+            <label for="password">Password</label>
+            <input id="password" type="password" name="password" required>
+
+            <label for="confirmPassword">Confirm password</label>
+            <input id="confirmPassword" type="password" name="confirm_password" required>
+
+            <div class="actions">
+                <input class="button" type="submit" value="Submit">
+                <input class="button" type="reset" value="Reset">
+            </div>
+        </form>
+
+        <div class="guest">
+            <p>If you want to keep going as a guest <a href="products.html">click here</a></p>
+        </div>
+    </main>
+
+    <div class="uni-bar">
+        <span class="name">Al Yamamah University</span>
+        <span>جامعة اليمامة</span>
+        <span class="tagline">A Better Tomorrow</span>
+    </div>
+
+    <script>
+        function validateSignup() {
+            var pw = document.getElementById("password").value;
+            var cpw = document.getElementById("confirmPassword").value;
+            if (pw !== cpw) {
+                alert("Passwords do not match.");
+                return false;
+            }
+            return true;
+        }
+
+        (function () {
+            var text = "Welcome to our website";
+            var i = 0;
+            var speed = 100;
+            var welcomeEl = document.querySelector("h3.welcome");
+            if (!welcomeEl) return;
+            welcomeEl.textContent = "";
+            function typeWriter() {
+                if (i < text.length) {
+                    welcomeEl.textContent += text.charAt(i);
+                    i++;
+                    setTimeout(typeWriter, speed);
+                }
+            }
+            window.addEventListener("load", typeWriter);
+        })();
+    </script>
+</body>
+</html>
